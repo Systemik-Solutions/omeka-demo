@@ -1,16 +1,20 @@
 ---
 title: "Halliday and Hasan Archive"
-summary: "A forthcoming digital archive dedicated to Halliday and Hasan."
+summary: "A digital archive dedicated to Halliday and Hasan."
 institution: ""
 tags: ["Language"]
 image: "/images/haliday.png"
 imageAlt: ""
 order: 13
 featured: false
-status: "coming-soon"
-links: []
+status: "available"
+links:
+  - label: "Explore collection"
+    url: "https://hallidayhasanarchive.org/"
 ---
 
-A forthcoming digital archive dedicated to Halliday and Hasan.
+A digital archive dedicated to Halliday and Hasan.
 
-This collection is in development. A link will be added when its website is available.
+## Explore this collection
+
+[Explore collection](https://hallidayhasanarchive.org/)
