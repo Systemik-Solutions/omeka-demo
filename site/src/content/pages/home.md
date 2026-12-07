@@ -51,4 +51,5 @@ partners:
       imageAlt: "Australian Research Data Commons, Australian Government and NCRIS. ARDC is enabled by NCRIS."
       layout: "banner"
 ---
-Australian Creative Histories & Futures is a co-investment partnership with the Australian Research Data Commons (ARDC) through the HASS and Indigenous Research Data Commons (DOI: [10.3565/3t64-zy41](https://doi.org/10.3565/3t64-zy41)). The ARDC is enabled by the Australian Government’s National Collaborative Research Infrastructure Strategy (NCRIS).
+Curated Collections is a co-investment partnership with the Australian Research Data Commons (ARDC) through the HASS and Indigenous Research Data Commons (DOI: 10.3565/j1at-y523). The ARDC is enabled by the Australian Government’s National Collaborative Research Infrastructure Strategy (NCRIS).
+
