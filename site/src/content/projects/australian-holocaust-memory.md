@@ -1,16 +1,22 @@
 ---
-title: "Australian Holocaust Memory"
-summary: "A forthcoming research collection on Australian Holocaust memory."
+title: "Learning from the Past"
+summary: "A national research project exploring how Australian students experience and respond to Holocaust museum education."
 institution: ""
 tags: ["History", "Society"]
-image: ""
-imageAlt: ""
+image: "/images/learning-from-the-past.webp"
+imageAlt: "A visitor examines a model building in a Holocaust museum display."
 order: 16
 featured: false
-status: "coming-soon"
-links: []
+status: "available"
+links:
+  - label: "Explore collection"
+    url: "https://learningfromthepastproject.org/s/holocaust-museum/page/home"
 ---
 
-A forthcoming research collection on Australian Holocaust memory.
+_Image credit: Simon Shiff, via [Learning from the Past](https://learningfromthepastproject.org/s/holocaust-museum/page/home)._
 
-This collection is in development. A link will be added when its website is available.
+Learning from the Past examines how Australian students experience Holocaust museum education. Following students before, during and after their museum visits, the project explores how they engage with difficult histories and make sense of what they encounter.
+
+## Explore this collection
+
+[Explore collection](https://learningfromthepastproject.org/s/holocaust-museum/page/home)
