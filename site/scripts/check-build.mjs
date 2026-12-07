@@ -14,9 +14,16 @@ async function walk(dir) {
   }
 }
 await walk(root);
-assert(
-  files.length >= 27,
-  "Expected product pages and all 16 project detail pages.",
+const contentCounts = await Promise.all(
+  ["src/content/pages", "src/content/projects"].map(async (directory) => {
+    const entries = await readdir(directory, { recursive: true, withFileTypes: true });
+    return entries.filter((entry) => entry.isFile() && entry.name.endsWith(".md")).length;
+  }),
+);
+assert.equal(
+  files.length,
+  contentCounts.reduce((total, count) => total + count, 0),
+  "Expected one static page for each main page and project Markdown file.",
 );
 let references = 0;
 const problems = [];

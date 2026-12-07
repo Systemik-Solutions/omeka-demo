@@ -53,7 +53,7 @@ The gallery's institution filter is populated from each project's `institution` 
 
 Project images live in `public/images/`. Use descriptive filenames and compressed images, ideally around 1200 pixels wide. When a project has no image yet, leave `image: ""` and `imageAlt: ""`; the gallery card and project page keep an empty image area. These fields may also be omitted. Adding an image path later displays the picture in the existing area, regardless of project status. Do not put research datasets or collection records in this repository.
 
-Every public page has a Markdown content file. There are 35 Markdown files: 16 projects, 12 main pages, 6 feature descriptions and 1 shared settings file. They use YAML front matter between `---` lines for structured fields; pages with longer prose also have a Markdown body.
+Every public page has a Markdown content file. Projects, main pages, feature descriptions and shared settings use YAML front matter between `---` lines for structured fields; pages with longer prose also have a Markdown body.
 
 | Content | Markdown source |
 | --- | --- |
